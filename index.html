@@ -173,6 +173,37 @@ details.more .body strong{color:var(--text);font-weight:600}
 details.more .body h4{font-size:.74rem;text-transform:uppercase;letter-spacing:.09em;color:var(--text);margin:14px 0 4px}
 details.more .body h4:first-child{margin-top:0}
 
+/* check: wat kan er op je telefoon staan? */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ck-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:-20px 0 20px;color:var(--muted);font-size:.86rem}
+.ck-legend > span{display:inline-flex;align-items:center;gap:7px}
+.lg-ic{width:24px;height:24px;border-radius:7px;display:inline-grid;place-items:center;background:var(--accent-soft);color:var(--accent);flex:none}
+.lg-ic svg{width:14px;height:14px}
+.ck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start;margin-bottom:20px}
+.ck{background:var(--surface);border:1px solid var(--line);border-radius:16px;transition:border-color .15s,background .15s}
+.ck:hover{border-color:color-mix(in srgb,var(--risk) 45%,var(--line))}
+.ck.on{border-color:var(--risk);background:color-mix(in srgb,var(--risk) 6%,var(--surface))}
+.ck-head{display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:center;width:100%;min-height:92px;padding:14px 16px;text-align:left;font:inherit;color:var(--text);background:none;border:0;border-radius:16px;cursor:pointer}
+.ck-head:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ck-box{width:20px;height:20px;border-radius:6px;border:2px solid color-mix(in srgb,var(--muted) 55%,transparent);display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:800;line-height:1}
+.ck.on .ck-box{background:var(--risk);border-color:var(--risk)}
+.ck.on .ck-box::after{content:"✓"}
+.ck-ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.ck-ic svg{width:20px;height:20px}
+.ck-txt b{display:block;font-size:.98rem;font-weight:700;line-height:1.3}
+.ck-txt small{display:block;margin-top:2px;font-size:.84rem;line-height:1.4;color:var(--muted)}
+.ck-body{margin:0 16px;padding:12px 0 16px;border-top:1px dashed color-mix(in srgb,var(--risk) 35%,var(--line))}
+.js .ck:not(.on) .ck-body{display:none}
+.check-sum{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin:0;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-sum > div:first-child{flex:1 1 320px}
+.check-sum p{margin:0}
+.check-sum .count{font-weight:700;font-size:1.05rem}
+.check-sum .count b{color:var(--risk);font-size:1.3rem}
+.check-safe{color:var(--accent);font-weight:600;margin-top:4px !important}
+.check-note{color:var(--muted);font-size:.84rem;margin-top:6px !important}
+.check-actions{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.src{font-size:.8rem;color:var(--muted);margin:10px 0 0}
+@media (max-width:600px){.ck-grid{grid-template-columns:1fr}.ck-head{min-height:108px}.check-actions{width:100%}}
 
 /* features */
 .features{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
@@ -249,12 +280,13 @@ footer .brand{font-size:.95rem}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z"/></symbol><symbol id="i-photo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.8"/><path d="M21 16l-5-5-9 9"/></symbol><symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5M9 13h7M9 17h5"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></symbol><symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="i-safe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="17" rx="3"/><rect x="6" y="6" width="12" height="11" rx="1.5"/><circle cx="11" cy="11.5" r="2.4"/><path d="M15.5 10v3M6 20v1.5M18 20v1.5"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-kbd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol><symbol id="i-ai" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol><symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-sd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h8l4 4v16H7z"/><path d="M10 5v3M13 5v3M16 7v1"/></symbol><symbol id="i-usb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="8" height="13" rx="2"/><path d="M9 9V3h6v6M11 5h.01M13 5h.01"/></symbol><symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol><symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h4"/></symbol><symbol id="i-notes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol><symbol id="i-android" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 17a7.5 7.5 0 0 1 15 0z"/><path d="M7.6 10.4L5.8 7.6M16.4 10.4l1.8-2.8"/><circle cx="9.3" cy="13.6" r=".9" fill="currentColor"/><circle cx="14.7" cy="13.6" r=".9" fill="currentColor"/></symbol><symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M5 21h14"/></symbol><symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h1M7 8v8M11 5v14M15 9v6M19 7v10"/></symbol><symbol id="i-q" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/><path d="M10 8.5a2 2 0 1 1 2.8 1.8c-.5.3-.8.7-.8 1.2M12 13.5h.01"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol><symbol id="i-gallery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="15" height="13" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></symbol><symbol id="i-app" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6M12 9v6"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z"/></symbol><symbol id="i-photo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.8"/><path d="M21 16l-5-5-9 9"/></symbol><symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5M9 13h7M9 17h5"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></symbol><symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="i-safe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="17" rx="3"/><rect x="6" y="6" width="12" height="11" rx="1.5"/><circle cx="11" cy="11.5" r="2.4"/><path d="M15.5 10v3M6 20v1.5M18 20v1.5"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-kbd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol><symbol id="i-ai" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol><symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-sd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h8l4 4v16H7z"/><path d="M10 5v3M13 5v3M16 7v1"/></symbol><symbol id="i-usb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="8" height="13" rx="2"/><path d="M9 9V3h6v6M11 5h.01M13 5h.01"/></symbol><symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol><symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h4"/></symbol><symbol id="i-notes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol><symbol id="i-android" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 17a7.5 7.5 0 0 1 15 0z"/><path d="M7.6 10.4L5.8 7.6M16.4 10.4l1.8-2.8"/><circle cx="9.3" cy="13.6" r=".9" fill="currentColor"/><circle cx="14.7" cy="13.6" r=".9" fill="currentColor"/></symbol><symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M5 21h14"/></symbol><symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h1M7 8v8M11 5v14M15 9v6M19 7v10"/></symbol><symbol id="i-q" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/><path d="M10 8.5a2 2 0 1 1 2.8 1.8c-.5.3-.8.7-.8 1.2M12 13.5h.01"/></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol><symbol id="i-gallery" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="15" height="13" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></symbol><symbol id="i-app" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6M12 9v6"/></symbol><symbol id="i-id" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16c.6-1.5 1.7-2.2 3-2.2s2.4.7 3 2.2M14 10h5M14 14h4"/></symbol><symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5a4 4 0 1 0 0 7M7.5 10.5h6M7.5 13.5h6"/></symbol><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></symbol><symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></symbol></svg>
 
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top"><img src="icon-safe.svg" alt="">AI-Safe <span class="plat">Android</span></a>
     <nav class="links">
+      <a href="#check"><span lang="nl">Check</span><span lang="en">Check</span></a>
       <a href="#waarom"><span lang="nl">Waarom</span><span lang="en">Why</span></a>
       <a href="#features"><span lang="nl">Features</span><span lang="en">Features</span></a>
       <a href="#uitleg"><span lang="nl">Aan de slag</span><span lang="en">Get started</span></a>
@@ -295,6 +327,7 @@ footer .brand{font-size:.95rem}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M5 21h14"/></svg>
           <span lang="nl">Download voor Android</span><span lang="en">Download for Android</span>
         </a>
+        <a class="btn-ghost" href="#check"><span lang="nl">Doe de check</span><span lang="en">Take the check</span></a>
         <a class="btn-ghost" href="#waarom"><span lang="nl">Waarom AI-Safe?</span><span lang="en">Why AI-Safe?</span></a>
       </div>
     </div>
@@ -350,6 +383,246 @@ footer .brand{font-size:.95rem}
         <span lang="nl">Android-app · Android 8.0 of nieuwer · 64-bit ARM · ca. 13 MB · NL, EN, DE, FR, IT, ES · Werkt de download niet? <a href="https://github.com/GosseVledder/AI-Safe/releases/latest">GitHub Releases</a></span>
         <span lang="en">Android app · Android 8.0 or newer · 64-bit ARM · approx. 13 MB · NL, EN, DE, FR, IT, ES · Download not working? <a href="https://github.com/GosseVledder/AI-Safe/releases/latest">GitHub Releases</a></span>
       </p>
+  </div>
+</section>
+
+<!-- CHECK: wat kan er op je telefoon staan? (owner 2026-12-01: interactive check, 19 items, unfold per tick) -->
+<section class="alt" id="check">
+  <div class="wrap">
+    <div class="kicker"><span lang="nl">Doe de check</span><span lang="en">Take the check</span></div>
+    <div class="intro">
+      <h2><span lang="nl">Wat kan er op je telefoon staan?</span><span lang="en">What could be on your phone?</span></h2>
+      <p lang="nl">Tik aan wat er in je galerij zou kunnen staan. Je ziet meteen wat AI of een kwaadwillende ermee kan.</p>
+      <p lang="en">Tap what could be in your gallery. You'll see right away what AI or someone with bad intentions can do with it.</p>
+    </div>
+    <p class="ck-legend"><span><span class="lg-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span lang="nl">Identiteit</span><span lang="en">Identity</span></span> <span><span class="lg-ic" aria-hidden="true"><svg><use href="#i-coin"/></svg></span><span lang="nl">Geld</span><span lang="en">Money</span></span> <span><span class="lg-ic" aria-hidden="true"><svg><use href="#i-home"/></svg></span><span lang="nl">Thuis</span><span lang="en">Home</span></span> <span><span class="lg-ic" aria-hidden="true"><svg><use href="#i-eye"/></svg></span><span lang="nl">Privé</span><span lang="en">Private</span></span> <span><span class="lg-ic" aria-hidden="true"><svg><use href="#i-briefcase"/></svg></span><span lang="nl">Werk</span><span lang="en">Work</span></span></p>
+    <div class="ck-grid">
+      <div class="ck" data-cat="geld">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-herstel"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-coin"/></svg></span><span class="ck-txt"><b><span lang="nl">Herstelzinnen</span><span lang="en">Recovery phrases</span></b><small><span lang="nl">Een screenshot is je hele wallet.</span><span lang="en">A screenshot is your whole wallet.</span></small><span class="vh"><span lang="nl">Categorie: Geld</span><span lang="en">Category: Money</span></span></span></button>
+        <div class="ck-body" id="risk-herstel">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Er is malware gevonden in gewone apps die de galerij met tekstherkenning doorzocht op screenshots van herstelzinnen, om zo crypto-wallets leeg te halen.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Malware has been found in ordinary apps that searched the gallery with text recognition for screenshots of recovery phrases, to empty crypto wallets.</div></li>
+          </ul>
+          <p class="src" lang="nl">Bron: <a href="https://kaspersky.com/about/press-releases/kaspersky-discovers-new-crypto-stealing-trojan-in-appstore-and-google-play" rel="noopener noreferrer" target="_blank">Kaspersky (februari 2025): SparkCat, malware in apps uit Google Play en de App Store.</a></p>
+          <p class="src" lang="en">Source: <a href="https://kaspersky.com/about/press-releases/kaspersky-discovers-new-crypto-stealing-trojan-in-appstore-and-google-play" rel="noopener noreferrer" target="_blank">Kaspersky (February 2025): SparkCat, malware in apps from Google Play and the App Store.</a></p>
+        </div>
+      </div>
+      <div class="ck" data-cat="prive">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-tickets"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-eye"/></svg></span><span class="ck-txt"><b><span lang="nl">Concerttickets</span><span lang="en">Concert tickets</span></b><small><span lang="nl">De QR-code is het ticket.</span><span lang="en">The QR code is the ticket.</span></small><span class="vh"><span lang="nl">Categorie: Privé</span><span lang="en">Category: Private</span></span></span></button>
+        <div class="ck-body" id="risk-tickets">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Wie de QR-code ziet (een meekijker, een gedeeld album, een gelekte cloud), kan hem kopiëren, er eerder mee naar binnen of hem doorverkopen.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Anyone who sees the QR code (someone looking along, a shared album, a leaked cloud) can copy it, get in before you or resell it.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="geld">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-cvc"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-coin"/></svg></span><span class="ck-txt"><b><span lang="nl">CVC-code</span><span lang="en">Card security code (CVC)</span></b><small><span lang="nl">Achterkant van je pas = online betalen.</span><span lang="en">Back of your card = paying online.</span></small><span class="vh"><span lang="nl">Categorie: Geld</span><span lang="en">Category: Money</span></span></span></button>
+        <div class="ck-body" id="risk-cvc">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Kaartnummer, vervaldatum en CVC zijn genoeg om online aankopen te doen op jouw rekening.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Card number, expiry date and CVC are enough to shop online at your expense.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="thuis">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-wifi"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-home"/></svg></span><span class="ck-txt"><b><span lang="nl">De wifi-sticker van je router</span><span lang="en">The wifi sticker on your router</span></b><small><span lang="nl">Je thuisnetwerk op een foto.</span><span lang="en">Your home network in one photo.</span></small><span class="vh"><span lang="nl">Categorie: Thuis</span><span lang="en">Category: Home</span></span></span></button>
+        <div class="ck-body" id="risk-wifi">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Met het wachtwoord kan iemand in de buurt op je netwerk, en van daaruit bij je camera&#x27;s, printer en slimme apparaten proberen te komen.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>With the password, someone nearby can join your network and from there try to reach your cameras, printer and smart devices.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="geld">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-codes"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-coin"/></svg></span><span class="ck-txt"><b><span lang="nl">Pincodes en wachtwoorden</span><span lang="en">PIN codes and passwords</span></b><small><span lang="nl">Die post-it is nu een foto.</span><span lang="en">That sticky note is now a photo.</span></small><span class="vh"><span lang="nl">Categorie: Geld</span><span lang="en">Category: Money</span></span></span></button>
+        <div class="ck-body" id="risk-codes">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>AI-tekstherkenning maakt elke gefotografeerde code doorzoekbaar. Samen met een gestolen pas of telefoon liggen je geld en je accounts binnen handbereik.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>AI text recognition makes every photographed code searchable. Together with a stolen card or phone, your money and accounts are within reach.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="prive">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-prive"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-eye"/></svg></span><span class="ck-txt"><b><span lang="nl">Privéfoto&#x27;s</span><span lang="en">Private photos</span></b><small><span lang="nl">Alleen voor jouw ogen.</span><span lang="en">For your eyes only.</span></small><span class="vh"><span lang="nl">Categorie: Privé</span><span lang="en">Category: Private</span></span></span></button>
+        <div class="ck-body" id="risk-prive">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Ze kunnen lekken, gebruikt worden voor afpersing (sextortion) of dienen als bron voor AI-deepfakes.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>They can leak, be used for extortion (sextortion) or serve as material for AI deepfakes.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="thuis">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-alarm"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-home"/></svg></span><span class="ck-txt"><b><span lang="nl">Alarmcode (thuis of kantoor)</span><span lang="en">Alarm code (home or office)</span></b><small><span lang="nl">Dat briefje voor de oppas of de schoonmaker staat nog in je galerij.</span><span lang="en">That note for the babysitter or cleaner is still in your gallery.</span></small><span class="vh"><span lang="nl">Categorie: Thuis</span><span lang="en">Category: Home</span></span></span></button>
+        <div class="ck-body" id="risk-alarm">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Tekstherkenning maakt de foto doorzoekbaar op &quot;code&quot;. Bij een lek of een meekijker kan een inbreker het alarm van je huis of kantoor uitschakelen.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Text recognition makes the photo searchable for &quot;code&quot;. After a leak, or with someone looking over your shoulder, a burglar can switch off the alarm at your home or office.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="prive">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-medisch"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-eye"/></svg></span><span class="ck-txt"><b><span lang="nl">Medische uitslagen</span><span lang="en">Medical results</span></b><small><span lang="nl">Van niemand anders.</span><span lang="en">Nobody else&#x27;s business.</span></small><span class="vh"><span lang="nl">Categorie: Privé</span><span lang="en">Category: Private</span></span></span></button>
+        <div class="ck-body" id="risk-medisch">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>AI-analyse kan er een gezondheidsprofiel uit afleiden. Bij een lek ligt gevoelige informatie op straat.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>AI analysis can build a health profile from them. After a leak, sensitive information is out in the open.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="id">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-idkaart"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span class="ck-txt"><b><span lang="nl">ID-kaart</span><span lang="en">ID card</span></b><small><span lang="nl">Een kopie is genoeg om je na te doen.</span><span lang="en">A copy is enough to pose as you.</span></small><span class="vh"><span lang="nl">Categorie: Identiteit</span><span lang="en">Category: Identity</span></span></span></button>
+        <div class="ck-body" id="risk-idkaart">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Een kopie komt door online identiteitscontroles en geeft oplichters echte gegevens voor overtuigende phishing.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>A copy gets through online identity checks and hands scammers real details for convincing phishing.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="thuis">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-vakantie"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-home"/></svg></span><span class="ck-txt"><b><span lang="nl">Vakantiefoto&#x27;s</span><span lang="en">Holiday photos</span></b><small><span lang="nl">AI weet of je thuis bent.</span><span lang="en">AI knows whether you&#x27;re home.</span></small><span class="vh"><span lang="nl">Categorie: Thuis</span><span lang="en">Category: Home</span></span></span></button>
+        <div class="ck-body" id="risk-vakantie">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Locatie en tijdstip in de foto&#x27;s vertellen cloud-AI dat je van huis bent. Bij een lek of een meekijker weten inbrekers dat ook.</div></li>
+            <li class="p"><i>✓</i><div><span class="tag">AI-Safe</span>Deel je een foto vanuit AI-Safe, dan gaat de locatie er standaard af.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Location and time in the photos tell cloud AI you are away. After a leak, or with someone looking over your shoulder, burglars know too.</div></li>
+            <li class="p"><i>✓</i><div><span class="tag">AI-Safe</span>When you share a photo from AI-Safe, its location is removed by default.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="id">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-paspoort"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span class="ck-txt"><b><span lang="nl">Paspoort</span><span lang="en">Passport</span></b><small><span lang="nl">Een kopie is goud waard voor fraudeurs.</span><span lang="en">A copy is gold to fraudsters.</span></small><span class="vh"><span lang="nl">Categorie: Identiteit</span><span lang="en">Category: Identity</span></span></span></button>
+        <div class="ck-body" id="risk-paspoort">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Met een kopie kan iemand op jouw naam accounts openen, een abonnement afsluiten of een woning huren.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>With a copy, someone can open accounts, take out subscriptions or rent a home in your name.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="prive">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-kinderen"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-eye"/></svg></span><span class="ck-txt"><b><span lang="nl">Foto&#x27;s van je kinderen</span><span lang="en">Photos of your children</span></b><small><span lang="nl">Hun privacy.</span><span lang="en">Their privacy.</span></small><span class="vh"><span lang="nl">Categorie: Privé</span><span lang="en">Category: Private</span></span></span></button>
+        <div class="ck-body" id="risk-kinderen">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Gezichtsherkenning, AI-training en deepfakes. Uit de foto&#x27;s is af te leiden waar ze zijn en waar ze dagelijks komen.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Face recognition, AI training and deepfakes. The photos reveal where they are and where they go every day.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="id">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-rijbewijs"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span class="ck-txt"><b><span lang="nl">Rijbewijs</span><span lang="en">Driving licence</span></b><small><span lang="nl">Je foto, je naam, je geboortedatum.</span><span lang="en">Your photo, your name, your date of birth.</span></small><span class="vh"><span lang="nl">Categorie: Identiteit</span><span lang="en">Category: Identity</span></span></span></button>
+        <div class="ck-body" id="risk-rijbewijs">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Pasfoto plus persoonsgegevens: genoeg om je identiteit te gebruiken, bijvoorbeeld bij een huurauto of een nep-verificatie.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Photo plus personal details: enough to use your identity, for example to hire a car or pass a fake verification.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="geld">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-loon"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-coin"/></svg></span><span class="ck-txt"><b><span lang="nl">Loonstrook</span><span lang="en">Payslip</span></b><small><span lang="nl">Salaris, werkgever en meer op één A4.</span><span lang="en">Salary, employer and more on one page.</span></small><span class="vh"><span lang="nl">Categorie: Geld</span><span lang="en">Category: Money</span></span></span></button>
+        <div class="ck-body" id="risk-loon">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Een echt inkomensbewijs voor een lening of huurwoning op jouw naam, of een geloofwaardig &quot;telefoontje van HR&quot;.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Real proof of income for a loan or rental in your name, or a convincing &quot;call from HR&quot;.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="id">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-handtekening"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span class="ck-txt"><b><span lang="nl">Je handtekening</span><span lang="en">Your signature</span></b><small><span lang="nl">Eén scan, eindeloos te kopiëren.</span><span lang="en">One scan, copied endlessly.</span></small><span class="vh"><span lang="nl">Categorie: Identiteit</span><span lang="en">Category: Identity</span></span></span></button>
+        <div class="ck-body" id="risk-handtekening">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Uit een gescand contract te knippen en onder een vals contract, een machtiging of een opzegging te plakken.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Cut from a scanned contract and pasted under a fake contract, a mandate or a cancellation.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="werk">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-pas"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-briefcase"/></svg></span><span class="ck-txt"><b><span lang="nl">Je toegangspas van het werk</span><span lang="en">Your work access badge</span></b><small><span lang="nl">Een foto is genoeg voor een namaakpas.</span><span lang="en">A photo is enough for a fake badge.</span></small><span class="vh"><span lang="nl">Categorie: Werk</span><span lang="en">Category: Work</span></span></span></button>
+        <div class="ck-body" id="risk-pas">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Een overtuigende kopie om achter een collega aan naar binnen te lopen. De chip klonen kan niet via een foto, binnenkomen wel.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>A convincing copy to follow a colleague through the door. A photo can&#x27;t clone the chip, but it can get someone inside.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="id">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-selfie"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span class="ck-txt"><b><span lang="nl">Selfievideo&#x27;s</span><span lang="en">Selfie videos</span></b><small><span lang="nl">Je gezicht als sleutel.</span><span lang="en">Your face as a key.</span></small><span class="vh"><span lang="nl">Categorie: Identiteit</span><span lang="en">Category: Identity</span></span></span></button>
+        <div class="ck-body" id="risk-selfie">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Ze kunnen de bron zijn voor een deepfake die een video-identificatie bij een bank of platform misleidt.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>They can feed a deepfake that fools a video identity check at a bank or platform.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="werk">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-werk"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-briefcase"/></svg></span><span class="ck-txt"><b><span lang="nl">Werkdocumenten en whiteboardfoto&#x27;s</span><span lang="en">Work documents and whiteboard photos</span></b><small><span lang="nl">Vertrouwelijk blijft vertrouwelijk.</span><span lang="en">Confidential stays confidential.</span></small><span class="vh"><span lang="nl">Categorie: Werk</span><span lang="en">Category: Work</span></span></span></button>
+        <div class="ck-body" id="risk-werk">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Plannen, prijzen en klantnamen in een AI-galerij of cloud op je eigen telefoon zijn een geschenk voor bedrijfsspionage.</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>Plans, prices and client names in an AI gallery or cloud on your own phone are a gift to corporate espionage.</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck" data-cat="id">
+        <button type="button" class="ck-head" aria-pressed="false" aria-expanded="false" aria-controls="risk-stem"><span class="ck-box" aria-hidden="true"></span><span class="ck-ic" aria-hidden="true"><svg><use href="#i-id"/></svg></span><span class="ck-txt"><b><span lang="nl">Video&#x27;s waarin je praat</span><span lang="en">Videos of you talking</span></b><small><span lang="nl">Je stem is na te maken.</span><span lang="en">Your voice can be copied.</span></small><span class="vh"><span lang="nl">Categorie: Identiteit</span><span lang="en">Category: Identity</span></span></span></button>
+        <div class="ck-body" id="risk-stem">
+          <ul class="rp" lang="nl">
+            <li class="r"><i>!</i><div><span class="tag">Het risico</span>Een kort fragment van je stem kan genoeg zijn om hem met AI te klonen. Daarmee belt een oplichter je familie: &quot;Mam, ik zit in de problemen, kun je geld overmaken?&quot;</div></li>
+          </ul>
+          <ul class="rp" lang="en">
+            <li class="r"><i>!</i><div><span class="tag">The risk</span>A short clip of your voice can be enough to clone it with AI. A scammer then calls your family: &quot;Mum, I&#x27;m in trouble, can you transfer some money?&quot;</div></li>
+          </ul>
+          <p class="src" lang="nl">Bron: <a href="https://www.rijksoverheid.nl/actueel/nieuws/2024/06/19/onderzoek-meer-dan-de-helft-van-de-nederlanders-hoort-geen-verschil-tussen-echte-en-gekloonde-stem-van-bekende" rel="noopener noreferrer" target="_blank">Onderzoek Rijksoverheid (2024): 6 op de 10 Nederlanders houdt een gekloonde stem van een bekende voor echt.</a></p>
+          <p class="src" lang="en">Source: <a href="https://www.government.nl/latest/news/2024/06/19/research-more-than-half-of-dutch-people-do-not-hear-the-difference-between-the-real-and-cloned-voice-of-a-someone-they-know" rel="noopener noreferrer" target="_blank">Dutch government research (2024): 6 in 10 Dutch people believe a cloned voice of someone they know is real.</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="check-sum">
+      <div>
+        <p class="count" id="check-count" aria-live="polite"><span lang="nl">Bij elk onderwerp zie je wat er mee kan gebeuren.</span><span lang="en">Each topic shows what can happen with it.</span></p>
+        <p class="check-safe"><span lang="nl">In AI-Safe staat het versleuteld, buiten je galerij, je cloudback-up en het zicht van AI.</span><span lang="en">In AI-Safe it is encrypted, out of your gallery, your cloud backup and the sight of AI.</span></p>
+        <p class="check-note"><span lang="nl">Je keuzes blijven in je browser; er wordt niets opgeslagen of verstuurd.</span><span lang="en">Your choices stay in your browser; nothing is stored or sent.</span></p>
+      </div>
+      <div class="check-actions">
+        <a class="btn" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M5 21h14"/></svg><span lang="nl">Download voor Android</span><span lang="en">Download for Android</span></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1057,6 +1330,30 @@ footer .brand{font-size:.95rem}
     // Opened from the app (Check for updates): land on the download section, not the top.
     var dl=document.getElementById('download');
     if(dl&&!location.hash) dl.scrollIntoView();
+  }
+
+  // Check "Wat kan er op je telefoon staan?": choices live only in this page (no storage, nothing sent).
+  // Ticking a tile unfolds its explanation in place; ticking it again folds it.
+  var opts=document.querySelectorAll('#check .ck-head'), count=document.getElementById('check-count');
+  if(opts.length&&count){
+    root.classList.add('js');
+    var total=opts.length;
+    function setOpt(o,on){o.setAttribute('aria-pressed',String(on));o.setAttribute('aria-expanded',String(on));o.parentNode.classList.toggle('on',on);}
+    function line(l,n){
+      if(l==='nl') return n?['Je vinkte ',n,' van de '+total+' aan. Op een telefoon zonder AI-Safe staat zoiets onbeschermd.']:['Tik hierboven aan wat er in je galerij zou kunnen staan.'];
+      return n?['You ticked ',n,' of '+total+'. On a phone without AI-Safe, things like these are unprotected.']:['Tap above what could be in your gallery.'];
+    }
+    function render(){
+      var n=0; opts.forEach(function(o){if(o.getAttribute('aria-pressed')==='true')n++;});
+      count.textContent='';
+      ['nl','en'].forEach(function(l){
+        var s=document.createElement('span'); s.lang=l;
+        line(l,n).forEach(function(p){if(typeof p==='number'){var b=document.createElement('b');b.textContent=p;s.appendChild(b);}else s.appendChild(document.createTextNode(p));});
+        count.appendChild(s);
+      });
+    }
+    opts.forEach(function(o){o.addEventListener('click',function(){setOpt(o,o.getAttribute('aria-pressed')!=='true');render();});});
+    render();
   }
 })();
 </script>
