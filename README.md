@@ -15,17 +15,18 @@ and screenshots of the safe stay black. The app itself contains no AI.
 ## All features
 
 ### Unlocking and security
-- PIN (6–16 digits) or pattern, with a delay after wrong attempts
-- Fingerprint unlock
-- Safe password and *Forgot your PIN?*
+- Opens straight away by default, like a gallery; everything in it stays encrypted, and it can't be opened while the phone is locked
+- Optional lock: PIN (6–16 digits) or pattern, with a delay after wrong attempts
+- Fingerprint unlock (with the lock)
+- Safe password (asked when needed: lock, SD card) and *Forgot your PIN?*
 - Auto-lock: leaving the app, screen off, inactivity
 - Always on: AES-256, keyboard doesn't learn, no internet, no account
-- No back door: without the PIN or a password *nobody* can open the safe, not even the makers of the app (by design)
+- No back door: the makers of the app can't open your safe; with the lock on, without the PIN or a password *nobody* can (by design)
 - Screenshots and screen recordings of the safe blocked (default)
 - Allow screenshots of the safe (off by default)
 - Location and identifying data removed when sharing (on by default)
 - Your own colour for the safe
-- *Since your last visit*: last opening and wrong PIN attempts (can be switched off)
+- *Since your last visit*: last opening and wrong PIN attempts, with the lock (can be switched off)
 
 ### Adding and capturing
 - Photos and videos via the photo picker, no limit
