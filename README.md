@@ -46,7 +46,8 @@ and screenshots of the safe stay black. The app itself contains no AI.
 - Sorting (also by date added), remembered per folder, a heading per month
 - Pin folders to the top
 - Drag-select, move, copy, rename
-- Undo after moving or deleting
+- Drag and drop files and folders onto folders
+- Undo history for moving, deleting, renaming and favourites
 - Favourites, recycle bin, grid 2–24 per row or list
 - Take files out of the safe again
 - Statistics: content, playing time, storage, backup status
