@@ -35,6 +35,7 @@ and screenshots of the safe stay black. The app itself contains no AI.
 - Share to the safe from other apps
 - Remove originals + reminder about the cloud copy
 - Camera straight into the safe, with grid lines and self-timer
+- Optional *AI Safe Camera* icon next to the app: opens the camera without the PIN; shots go encrypted into the folder *Camera* of your safe
 - Open an AI-Safe file from someone else
 - Document scanner: edges, perspective, black & white, PDF
 - Add audio files
