@@ -3,6 +3,10 @@
 **AI Safe** is an Android app: a safe place on your phone to manage documents, photos and videos, protected from AI.
 Manage means more than storing: you store, sort, view, edit, share and back up everything inside the safe.
 
+**AI Safe Camera:** the app comes with its own camera. Add the *AI Safe Camera* icon next to the app, tap it, and
+every photo and video you take is saved straight into your safe, encrypted – never in the gallery, and without
+opening the safe first.
+
 **Why it is useful:** your gallery, cloud backup, keyboard and screen assistants are read by AI more and more.
 Anything stored there unencrypted can be read, analysed or used to train AI. AI Safe takes your files out of there:
 everything is encrypted (AES-256), the app has no internet access and no account, files stay out of the gallery,
@@ -35,7 +39,7 @@ and screenshots of the safe stay black. The app itself contains no AI.
 - Share to the safe from other apps
 - Remove originals + reminder about the cloud copy
 - Camera straight into the safe, with grid lines and self-timer
-- Optional *AI Safe Camera* icon next to the app: opens the camera without the PIN; shots go encrypted into the folder *Camera* of your safe
+- *AI Safe Camera* icon next to the app: opens the camera without the PIN; photos and videos are saved straight into the folder *Camera* of your safe, encrypted (the camera can add, not view)
 - Open an AI-Safe file from someone else
 - Document scanner: edges, perspective, black & white, PDF
 - Add audio files
